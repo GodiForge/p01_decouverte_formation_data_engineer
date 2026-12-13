@@ -1,13 +1,12 @@
+docs/
+# Exclusions système et caches automatiques GodiForge
+AppData/
 .venv/
 __pycache__/
 *.pyc
-.env
-node_modules/
-dist/
-build/
-*.log
-# Exclusions système et caches automatiques GodiForge
-AppData/
 Desktop/
 Temp/
 Logs/
+node_modules/
+dist/
+build/
